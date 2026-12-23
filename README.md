@@ -1,5 +1,8 @@
 # SORA Japanese Dining
 
+
+[![Quality checks](https://github.com/mohamedeleiwa/sora-japanese-dining/actions/workflows/quality.yml/badge.svg)](https://github.com/mohamedeleiwa/sora-japanese-dining/actions/workflows/quality.yml)
+
 ![SORA Japanese Dining](assets/images/sora.webp)
 
 **Interactive menu and reservation experience** by [Mohamed Eleiwa](https://github.com/mohamedeleiwa).
